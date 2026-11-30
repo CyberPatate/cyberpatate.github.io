@@ -490,8 +490,11 @@ import Layout from '../../../layouts/Layout.astro';
         }
         const data = await res.json();
 
-        if (data.status === 'completed' && data.license_key) {
-          showSuccess(data.license_key, data.license_id);
+        const licenseKey = data.licenseKey ?? data.license_key;
+        const licenseId = data.licenseId ?? data.license_id;
+
+        if (data.status === 'completed' && licenseKey) {
+          showSuccess(licenseKey, licenseId);
           return;
         }
 
