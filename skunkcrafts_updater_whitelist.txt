@@ -1,0 +1,10 @@
+CHANGELOG.md|2579959238
+config.json|2726551517
+user_checklists.json.example|2725085705
+objects/AlphaFloor_Tablet.png|4055453571
+objects/CREDITS|2905281549
+objects/AlphaFloor_Tablet.obj|1942243026
+lin_x64/AlphaFloorEFB.xpl|837084481
+win_x64/AlphaFloorEFB.xpl|2208400406
+mac_x64/AlphaFloorEFB.xpl|1624566560
+user-guide.pdf|501567386
