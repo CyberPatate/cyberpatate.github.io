@@ -1028,9 +1028,10 @@
 <h3 id="1-top-status-bar">1. Top Status Bar<a class="headerlink" href="#1-top-status-bar" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Clock Display</strong>: Displays current simulation time.</li>
-<li><strong>Aircraft Type</strong>: Shows active aircraft variant (e.g., A319, A320neo, A321LR, A330-900, A340-600, DA42, C172).</li>
+<li><strong>Aircraft Type</strong>: Shows active aircraft variant (e.g., A319, A320neo, A321LR, A330-900, A340-600, B738, DA42, C172, PC12).</li>
 <li><strong>Power &amp; Indicators</strong>: Visual indicators for battery charge level and network status.</li>
 <li><strong>Minimize Button</strong>: Minimizes the 3D cockpit overlay on dual-mode tablet displays.</li>
+<li><strong>Host-Tablet Auto-Hide</strong>: On aircraft whose native EFB already provides a bezel or status bar (Zibo 737-800X, Thranda Pilatus PC-12), the Top Status Bar is automatically hidden inside the 3D cockpit tablet while remaining visible in the 2D popup window and web view.</li>
 </ul>
 <h3 id="2-main-content-area">2. Main Content Area<a class="headerlink" href="#2-main-content-area" title="Permanent link">&para;</a></h3>
 <p>This central viewport displays whichever application is currently open (e.g., Performance Calculator, SimBrief OFP, Charts, or Checklists).</p>
@@ -1055,6 +1056,8 @@
 <li><strong>Text Input</strong>: Click inside an input field (such as an airport ICAO code or gross weight) and type directly on your physical keyboard or use the virtual keyboard.</li>
 <li><strong>2D Floating Popup Window</strong>: Open or close the standalone 2D floating EFB window at any time from <strong>Plugins &gt; AlphaFloor EFB &gt; Show EFB Window</strong> or by binding a key/button to <code>AlphaFloorEFB/toggle_window</code>.</li>
 <li><strong>Minimizing the 3D EFB Overlay</strong>: On aircraft with a dual-mode 3D cockpit tablet, click the <strong>Minimize</strong> icon in the top status bar to temporarily hide the AlphaFloor EFB 3D overlay and access the underlying cockpit screen. To restore AlphaFloor EFB, tap the <strong>AviTab</strong> tab on the cockpit tablet screen, execute the <code>AlphaFloorEFB/toggle_overlay</code> command, or toggle <strong>Enable EFB Overlay</strong> in the <em>Plugins</em> menu.</li>
+<li><strong>Per-Aircraft Cockpit Tablet Toggle</strong>: Toggle <strong>Plugins &gt; AlphaFloor EFB &gt; Show on this aircraft's cockpit tablet</strong> (or the matching setting in <strong>Settings</strong>) to disable 3D cockpit rendering for the current aircraft (<code>.acf</code>) and yield the screen back to the aircraft's native tablet while keeping the 2D popup window and web view active.</li>
+<li><strong>Host-Tablet Integration (Zibo 737-800X &amp; Thranda Pilatus PC-12)</strong>: AlphaFloor EFB automatically appears when the AviTab page/app is open in the host EFB and hides when switching back to another native page or clicking ThrandaPad's Home button. Apps natively handled by the host tablet (Weight &amp; Balance, Ground Services, Checklists, and Takeoff/Landing Performance) are hidden to keep the launcher focused. On the Thranda Pilatus PC-12, scroll in the cockpit by clicking and dragging (mouse wheel scrolling is disabled on the 3D ThrandaPad screen, while still available in the 2D popup window and web view).</li>
 </ul>
 <h3 id="external-tablet-mobile-interaction">External Tablet &amp; Mobile Interaction<a class="headerlink" href="#external-tablet-mobile-interaction" title="Permanent link">&para;</a></h3>
 <p>When viewing the EFB on an iPad, Android tablet, phone, or laptop:</p>

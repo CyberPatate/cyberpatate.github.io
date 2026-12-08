@@ -769,6 +769,56 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#cockpit-tablet-avitab-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cockpit Tablet &amp; AviTab Integration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cockpit Tablet &amp; AviTab Integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#my-avitab-enabled-aircraft-does-not-show-alphafloor-efb-in-the-3d-cockpit-tablet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        My AviTab-enabled aircraft does not show AlphaFloor EFB in the 3D cockpit tablet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-are-weight-balance-ground-services-checklists-or-performance-missing-on-the-zibo-737-800x-or-thranda-pc-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why are Weight &amp; Balance, Ground Services, Checklists, or Performance missing on the Zibo 737-800X or Thranda PC-12?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mouse-wheel-scrolling-does-not-work-on-the-thranda-pc-12-cockpit-tablet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mouse wheel scrolling does not work on the Thranda PC-12 cockpit tablet
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#remote-tablet-wi-fi-streaming-issues" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -948,6 +998,56 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#cockpit-tablet-avitab-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cockpit Tablet &amp; AviTab Integration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cockpit Tablet &amp; AviTab Integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#my-avitab-enabled-aircraft-does-not-show-alphafloor-efb-in-the-3d-cockpit-tablet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        My AviTab-enabled aircraft does not show AlphaFloor EFB in the 3D cockpit tablet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-are-weight-balance-ground-services-checklists-or-performance-missing-on-the-zibo-737-800x-or-thranda-pc-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why are Weight &amp; Balance, Ground Services, Checklists, or Performance missing on the Zibo 737-800X or Thranda PC-12?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mouse-wheel-scrolling-does-not-work-on-the-thranda-pc-12-cockpit-tablet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mouse wheel scrolling does not work on the Thranda PC-12 cockpit tablet
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#remote-tablet-wi-fi-streaming-issues" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1112,8 +1212,24 @@
 <h1 id="troubleshooting-faq">Troubleshooting &amp; FAQ<a class="headerlink" href="#troubleshooting-faq" title="Permanent link">&para;</a></h1>
 <p>This section provides solutions for common setup questions, network connectivity, and troubleshooting tips.</p>
 <blockquote>
-<p>The <strong>AviTab</strong> plugin should be disabled when using AlphaFloor EFB to avoid any unexpected interactions.</p>
+<p>AlphaFloor EFB automatically detects when the standalone <strong>AviTab</strong> plugin is enabled and yields <code>AviTab.json</code> cockpit tablet slots to avoid conflicts while remaining available in the 2D popup window and web mode. Disable the standalone AviTab plugin if you want AlphaFloor EFB to render inside the 3D cockpit tablet.</p>
 </blockquote>
+<hr />
+<h2 id="cockpit-tablet-avitab-integration">Cockpit Tablet &amp; AviTab Integration<a class="headerlink" href="#cockpit-tablet-avitab-integration" title="Permanent link">&para;</a></h2>
+<h3 id="my-avitab-enabled-aircraft-does-not-show-alphafloor-efb-in-the-3d-cockpit-tablet">My AviTab-enabled aircraft does not show AlphaFloor EFB in the 3D cockpit tablet<a class="headerlink" href="#my-avitab-enabled-aircraft-does-not-show-alphafloor-efb-in-the-3d-cockpit-tablet" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Verify that the standalone <strong>AviTab</strong> plugin is disabled in Plugin Admin (when enabled, AlphaFloor EFB yields <code>AviTab.json</code> slots to AviTab).</li>
+<li>Confirm that <strong>Plugins &gt; AlphaFloor EFB &gt; Show on this aircraft's cockpit tablet</strong> (or the matching setting in <strong>Settings</strong>) is enabled for the active aircraft.</li>
+<li>Ensure the aircraft folder contains a valid <code>AviTab.json</code> with <code>"enabled": true</code>.</li>
+</ul>
+<h3 id="why-are-weight-balance-ground-services-checklists-or-performance-missing-on-the-zibo-737-800x-or-thranda-pc-12">Why are Weight &amp; Balance, Ground Services, Checklists, or Performance missing on the Zibo 737-800X or Thranda PC-12?<a class="headerlink" href="#why-are-weight-balance-ground-services-checklists-or-performance-missing-on-the-zibo-737-800x-or-thranda-pc-12" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Those applications are hidden intentionally on host-tablet aircraft that provide their own native EFB pages for payload loading, ground handling, checklists, and performance calculations, keeping the cockpit tablet focused on SimBrief OFP, Navigraph Charts, Weather, Documents, Notepad, Browser, and Settings.</li>
+</ul>
+<h3 id="mouse-wheel-scrolling-does-not-work-on-the-thranda-pc-12-cockpit-tablet">Mouse wheel scrolling does not work on the Thranda PC-12 cockpit tablet<a class="headerlink" href="#mouse-wheel-scrolling-does-not-work-on-the-thranda-pc-12-cockpit-tablet" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Cockpit mouse wheel scrolling is intentionally disabled on the Thranda Pilatus PC-12 due to how ThrandaPad forwards scroll input; click and drag on the cockpit tablet screen to scroll, or use mouse wheel scrolling in the 2D popup window or external web view.</li>
+</ul>
 <hr />
 <h2 id="remote-tablet-wi-fi-streaming-issues">Remote Tablet &amp; Wi-Fi Streaming Issues<a class="headerlink" href="#remote-tablet-wi-fi-streaming-issues" title="Permanent link">&para;</a></h2>
 <h3 id="my-ipad-or-tablet-cannot-open-the-efb-web-page">My iPad or tablet cannot open the EFB web page<a class="headerlink" href="#my-ipad-or-tablet-cannot-open-the-efb-web-page" title="Permanent link">&para;</a></h3>

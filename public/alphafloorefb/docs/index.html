@@ -317,10 +317,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-cockpit-efb-integration-existing-screen-takeover" class="md-nav__link">
+  <a href="#2-cockpit-efb-integration-dedicated-support" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Cockpit EFB Integration (Existing Screen Takeover)
+        2. Cockpit EFB Integration (Dedicated Support)
       
     </span>
   </a>
@@ -328,10 +328,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#3-other-aircraft-generic-mode" class="md-nav__link">
+  <a href="#3-avitab-enabled-aircraft-automatic-cockpit-integration" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Other Aircraft (Generic Mode)
+        3. AviTab-Enabled Aircraft (Automatic Cockpit Integration)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-other-aircraft-2d-popup-web-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Other Aircraft (2D Popup &amp; Web Mode)
       
     </span>
   </a>
@@ -898,10 +909,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-cockpit-efb-integration-existing-screen-takeover" class="md-nav__link">
+  <a href="#2-cockpit-efb-integration-dedicated-support" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Cockpit EFB Integration (Existing Screen Takeover)
+        2. Cockpit EFB Integration (Dedicated Support)
       
     </span>
   </a>
@@ -909,10 +920,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#3-other-aircraft-generic-mode" class="md-nav__link">
+  <a href="#3-avitab-enabled-aircraft-automatic-cockpit-integration" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Other Aircraft (Generic Mode)
+        3. AviTab-Enabled Aircraft (Automatic Cockpit Integration)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-other-aircraft-2d-popup-web-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Other Aircraft (2D Popup &amp; Web Mode)
       
     </span>
   </a>
@@ -974,23 +996,31 @@
 <ul>
 <li><strong>Laminar Research Airbus A330-300</strong>: Injects a standalone 3D tablet hardware model directly into the 3D cockpit via the modern X-Plane Avionics API, featuring native 3D mouse capture and physical bezel controls.</li>
 </ul>
-<h3 id="2-cockpit-efb-integration-existing-screen-takeover">2. Cockpit EFB Integration (Existing Screen Takeover)<a class="headerlink" href="#2-cockpit-efb-integration-existing-screen-takeover" title="Permanent link">&para;</a></h3>
-<p>Renders directly into the aircraft's existing cockpit tablet display / AviTab slot with interactive touchscreen support and dual-mode overlay minimizing:
+<h3 id="2-cockpit-efb-integration-dedicated-support">2. Cockpit EFB Integration (Dedicated Support)<a class="headerlink" href="#2-cockpit-efb-integration-dedicated-support" title="Permanent link">&para;</a></h3>
+<p>Renders directly into the aircraft's existing cockpit tablet display / AviTab slot with tailored aircraft systems, interactive touchscreen support, and overlay minimizing or host-page synchronization:
 * <strong>ToLiss A319</strong>
 * <strong>ToLiss A320 &amp; A320neo</strong>
 * <strong>ToLiss A321, A321neo, A321LR &amp; A321XLR</strong>
 * <strong>ToLiss A330-900</strong>
 * <strong>ToLiss A340-600</strong>
+* <strong>Zibo 737-800X</strong> (and LevelUp 737NG): Renders inside the Zibo EFB's AviTab page, automatically following page visibility, hiding the redundant cockpit top status bar, and hiding duplicate apps natively handled by the Zibo EFB (Weight &amp; Balance, Ground Services, Checklists, and Takeoff/Landing Performance).
 * <strong>Aerobask Diamond DA42 NG</strong> (native 3D tablet cockpit integration, tailored ground handling, and operational checklists)
-* <strong>Airfoillabs Cessna 172 Digital</strong> (native 3D tablet screen integration, tailored GA ground operations, tie-downs, engine covers, and full checklists)</p>
-<h3 id="3-other-aircraft-generic-mode">3. Other Aircraft (Generic Mode)<a class="headerlink" href="#3-other-aircraft-generic-mode" title="Permanent link">&para;</a></h3>
+* <strong>Airfoillabs Cessna 172 Digital</strong> (native 3D tablet screen integration, tailored GA ground operations, tie-downs, engine covers, and full checklists)
+* <strong>Thranda Pilatus PC-12</strong>: Renders inside ThrandaPad's AviTab app, automatically following AviTab and Home visibility transitions, hiding the redundant cockpit top status bar, and hiding duplicate apps natively handled by ThrandaPad (Weight &amp; Balance, Ground Services, Checklists, and Takeoff/Landing Performance).</p>
+<h3 id="3-avitab-enabled-aircraft-automatic-cockpit-integration">3. AviTab-Enabled Aircraft (Automatic Cockpit Integration)<a class="headerlink" href="#3-avitab-enabled-aircraft-automatic-cockpit-integration" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>All Other X-Plane 12 Aircraft</strong>: Operates via the resizable 2D floating popup window and external Wi-Fi tablet streaming. Provides SimBrief OFP dispatch, Navigraph charts, live weather and radar, PDF documents, operational checklists, and generic fuel and payload sliders. (3D cockpit tablet integration and aircraft-specific FMGS/door automation are not available in Generic Mode).</li>
+<li><strong>Any Aircraft with <code>AviTab.json</code></strong>: Automatically detects <code>AviTab.json</code> cockpit tablet slots and renders AlphaFloor EFB inside the 3D cockpit tablet with touchscreen interaction in Generic Mode.</li>
+<li><strong>Per-Aircraft Cockpit Tablet Toggle</strong>: Enable or disable 3D cockpit rendering per aircraft via <strong>Plugins &gt; AlphaFloor EFB &gt; Show on this aircraft's cockpit tablet</strong> or <strong>Settings</strong> to yield back to the aircraft's native tablet at any time while keeping the 2D popup window and web view active.</li>
+<li><strong>Standalone AviTab Coexistence</strong>: If the standalone AviTab plugin is active, AlphaFloor EFB automatically yields <code>AviTab.json</code> cockpit slots to avoid conflicts and remains available via the 2D popup window and web streaming.</li>
+</ul>
+<h3 id="4-other-aircraft-2d-popup-web-mode">4. Other Aircraft (2D Popup &amp; Web Mode)<a class="headerlink" href="#4-other-aircraft-2d-popup-web-mode" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Aircraft Without a Cockpit Tablet Slot</strong>: Operates via the resizable 2D floating popup window and external Wi-Fi tablet streaming. Provides SimBrief OFP dispatch, Navigraph charts, live weather and radar, PDF documents, operational checklists, and generic fuel and payload sliders. (3D cockpit tablet integration and aircraft-specific FMGS/door automation are not available in Generic Mode).</li>
 </ul>
 <hr />
 <h2 id="operating-modes">Operating Modes<a class="headerlink" href="#operating-modes" title="Permanent link">&para;</a></h2>
 <ol>
-<li><strong>3D Virtual Cockpit Integration</strong>: Renders directly onto compatible 3D cockpit tablet screens on supported aircraft (ToLiss fleet, Aerobask DA42, Airfoillabs C172), or injects a dedicated 3D tablet model into the cockpit via the modern Avionics API (Laminar Research A330-300).</li>
+<li><strong>3D Virtual Cockpit Integration</strong>: Renders directly onto compatible 3D cockpit tablet screens on supported aircraft (ToLiss fleet, Zibo 737-800X, Aerobask DA42, Airfoillabs C172, Thranda Pilatus PC-12) as well as any AviTab-enabled aircraft (<code>AviTab.json</code>), or injects a dedicated 3D tablet model into the cockpit via the modern Avionics API (Laminar Research A330-300).</li>
 <li><strong>2D Floating Popup Window</strong>: Open a resizable 2D floating EFB window in any aircraft via <code>Plugins &gt; AlphaFloor EFB &gt; Show EFB Window</code> or the <code>AlphaFloorEFB/toggle_window</code> keybind command.</li>
 <li><strong>External Device (Wi-Fi LAN Streaming)</strong>: Connect your iPad, Android tablet, phone, or secondary computer to the same local network as your simulation PC. Open the network address displayed in the EFB Settings to control the EFB with responsive touch controls.</li>
 </ol>

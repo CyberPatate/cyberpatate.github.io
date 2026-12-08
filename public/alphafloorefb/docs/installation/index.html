@@ -1012,7 +1012,7 @@
 <h1 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h1>
 <p>This guide walks you through installing AlphaFloor EFB into X-Plane 12, verifying the setup, and configuring external tablet connections over your local network.</p>
 <blockquote>
-<p>The <strong>AviTab</strong> plugin should be disabled when using AlphaFloor EFB to avoid any unexpected interactions.</p>
+<p>AlphaFloor EFB automatically detects when the standalone <strong>AviTab</strong> plugin is enabled and yields <code>AviTab.json</code> cockpit tablet slots to avoid conflicts while remaining available in the 2D popup window and web mode. Disable the standalone AviTab plugin if you want AlphaFloor EFB to render inside the 3D cockpit tablet.</p>
 </blockquote>
 <hr />
 <h2 id="system-requirements">System Requirements<a class="headerlink" href="#system-requirements" title="Permanent link">&para;</a></h2>
@@ -1024,8 +1024,9 @@
 <li><strong>Linux</strong>: Ubuntu 22.04 LTS, Debian 12, Fedora 38 or equivalent 64-bit distribution with standard glibc.</li>
 <li><strong>Supported Aircraft &amp; Display Integration</strong>:</li>
 <li><strong>3D Injected Tablet</strong>: Exclusively on the Laminar Research Airbus A330-300 via the X-Plane Avionics API.</li>
-<li><strong>Cockpit EFB Screen Takeover</strong>: Exclusively on the ToLiss Airbus fleet (A319, A320/neo, A321/XLR, A330-900, A340-600), Aerobask Diamond DA42 NG, and Airfoillabs Cessna 172 Digital.</li>
-<li><strong>Other Aircraft (Generic Mode)</strong>: All other X-Plane 12 aircraft via the resizable 2D floating popup window and external Wi-Fi tablet streaming.</li>
+<li><strong>Dedicated Cockpit EFB Integration</strong>: ToLiss Airbus fleet (A319, A320/neo, A321/XLR, A330-900, A340-600), Zibo 737-800X (and LevelUp 737NG), Aerobask Diamond DA42 NG, Airfoillabs Cessna 172 Digital, and Thranda Pilatus PC-12.</li>
+<li><strong>AviTab-Enabled Aircraft (<code>AviTab.json</code>)</strong>: Automatic 3D cockpit tablet integration on any aircraft declaring an <code>AviTab.json</code> slot, with per-aircraft enable/disable in <strong>Plugins &gt; AlphaFloor EFB &gt; Show on this aircraft's cockpit tablet</strong> or <strong>Settings</strong>.</li>
+<li><strong>Other Aircraft (2D Popup &amp; Web Mode)</strong>: All other X-Plane 12 aircraft via the resizable 2D floating popup window and external Wi-Fi tablet streaming.</li>
 </ul>
 <hr />
 <h2 id="step-by-step-installation">Step-by-Step Installation<a class="headerlink" href="#step-by-step-installation" title="Permanent link">&para;</a></h2>
