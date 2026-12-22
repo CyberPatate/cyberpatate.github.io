@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -514,10 +514,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#4-weather-metar-taf" class="md-nav__link">
+  <a href="#4-weather-metar-taf-winds-aloft" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Weather, METAR &amp; TAF
+        4. Weather, METAR, TAF &amp; Winds Aloft
       
     </span>
   </a>
@@ -525,10 +525,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#5-full-pdf-briefing-package" class="md-nav__link">
+  <a href="#5-briefing-package-notams-atc-flight-plan-maps-ofp" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Full PDF Briefing Package
+        5. Briefing Package (NOTAMs, ATC Flight Plan, Maps &amp; OFP)
       
     </span>
   </a>
@@ -676,6 +676,62 @@
     
   
     Weather
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../acars/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ACARS & CPDLC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notepad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notepad
   
 
     
@@ -946,10 +1002,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#4-weather-metar-taf" class="md-nav__link">
+  <a href="#4-weather-metar-taf-winds-aloft" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Weather, METAR &amp; TAF
+        4. Weather, METAR, TAF &amp; Winds Aloft
       
     </span>
   </a>
@@ -957,10 +1013,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#5-full-pdf-briefing-package" class="md-nav__link">
+  <a href="#5-briefing-package-notams-atc-flight-plan-maps-ofp" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Full PDF Briefing Package
+        5. Briefing Package (NOTAMs, ATC Flight Plan, Maps &amp; OFP)
       
     </span>
   </a>
@@ -1008,7 +1064,9 @@
 <li><strong>Flight Number &amp; Call sign</strong> (e.g., <code>AFR1234</code>)</li>
 <li><strong>Departure &amp; Arrival Airports</strong> with scheduled departure times and estimated flight duration</li>
 <li><strong>Planned Runways &amp; ATC Filed Route</strong>: Filed route text includes planned departure and arrival runways for streamlined FMC/MCDU flight plan entry.</li>
-<li><strong>Alternate Airport(s)</strong> with distance and reserve fuel requirements</li>
+<li><strong>Alternate Airport(s)</strong> with distance, routing, and reserve fuel requirements</li>
+<li><strong>Quick Chart Pinning</strong>: If your Navigraph account is connected, pin matching departure or arrival charts straight into the <strong>Charts</strong> app with a single tap.</li>
+<li><strong>Diversion</strong>: Tap <strong>Divert</strong> to divert to one of your planned alternates, search for any other airport, or import a newly generated SimBrief diversion OFP. Switching to a diversion updates your active destination across the OFP, <strong>Landing Performance</strong>, and <strong>Charts</strong>. You can undo the diversion at any time to restore the original flight plan.</li>
 <li><strong>Cruising Altitude / Initial Flight Level</strong> (e.g., <code>FL350</code>)</li>
 <li><strong>Airframe Type &amp; Registration</strong></li>
 </ul>
@@ -1038,17 +1096,24 @@
 </ul>
 <p><img alt="SimBrief Navigation Log" src="../../assets/images/SimbriefOFPNavlog.png" /></p>
 <hr />
-<h3 id="4-weather-metar-taf">4. Weather, METAR &amp; TAF<a class="headerlink" href="#4-weather-metar-taf" title="Permanent link">&para;</a></h3>
-<p>Aggregates real-time weather reports for all airports along your itinerary:</p>
+<h3 id="4-weather-metar-taf-winds-aloft">4. Weather, METAR, TAF &amp; Winds Aloft<a class="headerlink" href="#4-weather-metar-taf-winds-aloft" title="Permanent link">&para;</a></h3>
+<p>Pulls together the weather for your flight in one place:</p>
 <ul>
 <li><strong>Departure Weather</strong>: Raw METAR, decoded wind, altimeter setting (QNH/inHg), temperature, and runway surface reports.</li>
 <li><strong>Destination Weather</strong>: Current conditions and terminal aerodrome forecasts (TAF).</li>
-<li><strong>Enroute Alternates</strong>: Quick-reference weather cards for emergency diversion planning.</li>
+<li><strong>Enroute Alternates</strong>: Quick-reference weather cards for diversion planning.</li>
+<li><strong>En-Route Winds Aloft</strong>: Displays the wind direction, speed, and temperature forecasts from your OFP across your cruise waypoints and flight levels.</li>
 </ul>
 <p><img alt="SimBrief Weather &amp; METAR" src="../../assets/images/SimbriefOFPWeather.png" /></p>
 <hr />
-<h3 id="5-full-pdf-briefing-package">5. Full PDF Briefing Package<a class="headerlink" href="#5-full-pdf-briefing-package" title="Permanent link">&para;</a></h3>
-<p>View the complete, multi-page operational flight plan document formatted exactly as generated by your airline dispatch:</p>
+<h3 id="5-briefing-package-notams-atc-flight-plan-maps-ofp">5. Briefing Package (NOTAMs, ATC Flight Plan, Maps &amp; OFP)<a class="headerlink" href="#5-briefing-package-notams-atc-flight-plan-maps-ofp" title="Permanent link">&para;</a></h3>
+<p>The <strong>Briefing</strong> tab gives you direct access to the rest of your dispatch package without having to scroll through a giant PDF:</p>
+<ul>
+<li><strong>NOTAMs</strong>: Airport and en-route NOTAMs from your OFP, organized for quick reading.</li>
+<li><strong>ATC Flight Plan</strong>: The formatted ICAO ATC flight plan ready to review or copy.</li>
+<li><strong>Briefing Maps</strong>: Route, significant weather, and wind charts included with your SimBrief dispatch.</li>
+<li><strong>Full OFP</strong>: View the complete operational flight plan document formatted by SimBrief.</li>
+</ul>
 <p><img alt="SimBrief OFP PDF" src="../../assets/images/SimbriefOFPPDF.png" /></p>
 
 

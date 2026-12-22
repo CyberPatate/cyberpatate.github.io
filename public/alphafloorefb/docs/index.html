@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -53,7 +53,7 @@
       
     
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -692,6 +692,62 @@
   
   
     <li class="md-nav__item">
+      <a href="apps/acars/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ACARS & CPDLC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="apps/notepad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notepad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="apps/documents/" class="md-nav__link">
         
   
@@ -986,7 +1042,7 @@
 
 
 <h1 id="alphafloor-efb-user-guide">AlphaFloor EFB User Guide<a class="headerlink" href="#alphafloor-efb-user-guide" title="Permanent link">&para;</a></h1>
-<p>Welcome to the <strong>AlphaFloor EFB</strong> user guide. AlphaFloor EFB is a modern Electronic Flight Bag designed for X-Plane 12. It provides comprehensive operational flight planning, performance calculations, aircraft weight and balance management, charts, checklists, documents, weather radar, and ground servicing tools.</p>
+<p>Welcome to the <strong>AlphaFloor EFB</strong> user guide. AlphaFloor EFB is an Electronic Flight Bag for X-Plane 12 covering SimBrief flight planning, takeoff and landing performance, weight and balance, Navigraph charts with airport info and radio tuning, weather radar, ACARS/CPDLC, notepad, checklists, documents, and ground services.</p>
 <p>AlphaFloor EFB can be operated directly inside a 3D cockpit tablet on supported airframes, in a native 2D floating popup window, or streamed over your local network to any tablet, iPad, phone, or secondary computer.</p>
 <p><img alt="AlphaFloor EFB Home Screen" src="assets/images/HomeScreen.png" /></p>
 <hr />
@@ -994,16 +1050,18 @@
 <p>AlphaFloor EFB provides dedicated cockpit integrations and tailored systems for officially supported airframes, while extending baseline flight bag features to any aircraft via its 2D popup window and web streaming:</p>
 <h3 id="1-injected-3d-virtual-cockpit-tablet">1. Injected 3D Virtual Cockpit Tablet<a class="headerlink" href="#1-injected-3d-virtual-cockpit-tablet" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Laminar Research Airbus A330-300</strong>: Injects a standalone 3D tablet hardware model directly into the 3D cockpit via the modern X-Plane Avionics API, featuring native 3D mouse capture and physical bezel controls.</li>
+<li><strong>Laminar Research Airbus A330-300</strong>: Adds a 3D tablet directly inside the cockpit with mouse interaction and bezel controls.</li>
+<li><strong>Aerobask Dassault Falcon 8X</strong>: Adds a 3D tablet inside the cockpit with brightness control, fuel and payload loading, ground services (doors, chocks, covers, GPU panel), and normal operational checklists.</li>
 </ul>
 <h3 id="2-cockpit-efb-integration-dedicated-support">2. Cockpit EFB Integration (Dedicated Support)<a class="headerlink" href="#2-cockpit-efb-integration-dedicated-support" title="Permanent link">&para;</a></h3>
-<p>Renders directly into the aircraft's existing cockpit tablet display / AviTab slot with tailored aircraft systems, interactive touchscreen support, and overlay minimizing or host-page synchronization:
+<p>Renders directly onto the aircraft's existing cockpit tablet display / AviTab slot with tailored aircraft systems, interactive touchscreen support, and overlay minimizing or host-page synchronization:
 * <strong>ToLiss A319</strong>
 * <strong>ToLiss A320 &amp; A320neo</strong>
 * <strong>ToLiss A321, A321neo, A321LR &amp; A321XLR</strong>
 * <strong>ToLiss A330-900</strong>
 * <strong>ToLiss A340-600</strong>
 * <strong>Zibo 737-800X</strong> (and LevelUp 737NG): Renders inside the Zibo EFB's AviTab page, automatically following page visibility, hiding the redundant cockpit top status bar, and hiding duplicate apps natively handled by the Zibo EFB (Weight &amp; Balance, Ground Services, Checklists, and Takeoff/Landing Performance).
+* <strong>Felis Boeing 747-200F</strong>: Renders inside the aircraft's AviTab tablet page and follows host-tablet page transitions.
 * <strong>Aerobask Diamond DA42 NG</strong> (native 3D tablet cockpit integration, tailored ground handling, and operational checklists)
 * <strong>Airfoillabs Cessna 172 Digital</strong> (native 3D tablet screen integration, tailored GA ground operations, tie-downs, engine covers, and full checklists)
 * <strong>Thranda Pilatus PC-12</strong>: Renders inside ThrandaPad's AviTab app, automatically following AviTab and Home visibility transitions, hiding the redundant cockpit top status bar, and hiding duplicate apps natively handled by ThrandaPad (Weight &amp; Balance, Ground Services, Checklists, and Takeoff/Landing Performance).</p>
@@ -1020,7 +1078,7 @@
 <hr />
 <h2 id="operating-modes">Operating Modes<a class="headerlink" href="#operating-modes" title="Permanent link">&para;</a></h2>
 <ol>
-<li><strong>3D Virtual Cockpit Integration</strong>: Renders directly onto compatible 3D cockpit tablet screens on supported aircraft (ToLiss fleet, Zibo 737-800X, Aerobask DA42, Airfoillabs C172, Thranda Pilatus PC-12) as well as any AviTab-enabled aircraft (<code>AviTab.json</code>), or injects a dedicated 3D tablet model into the cockpit via the modern Avionics API (Laminar Research A330-300).</li>
+<li><strong>3D Virtual Cockpit Integration</strong>: Renders directly onto compatible 3D cockpit tablet screens on supported aircraft (ToLiss fleet, Zibo 737-800X, Felis 747-200F, Aerobask DA42, Airfoillabs C172, Thranda Pilatus PC-12) as well as any AviTab-enabled aircraft (<code>AviTab.json</code>), or adds a 3D tablet directly inside the cockpit on the Laminar Research A330-300 and Aerobask Falcon 8X.</li>
 <li><strong>2D Floating Popup Window</strong>: Open a resizable 2D floating EFB window in any aircraft via <code>Plugins &gt; AlphaFloor EFB &gt; Show EFB Window</code> or the <code>AlphaFloorEFB/toggle_window</code> keybind command.</li>
 <li><strong>External Device (Wi-Fi LAN Streaming)</strong>: Connect your iPad, Android tablet, phone, or secondary computer to the same local network as your simulation PC. Open the network address displayed in the EFB Settings to control the EFB with responsive touch controls.</li>
 </ol>
