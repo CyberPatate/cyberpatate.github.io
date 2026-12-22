@@ -8,77 +8,77 @@ const carouselSlides = [
   {
     id: 'a330-cockpit',
     title: 'In-Cockpit 3D Tablet — Laminar A330-300',
-    caption: 'Standalone 3D tablet hardware model injected directly into the cockpit via the modern X-Plane Avionics API',
+    caption: 'Mounted 3D tablet right inside the Laminar A330-300 cockpit with mouse and bezel controls',
     image: '/images/alphafloorefb/CockpitA330Laminar.jpg',
     tab: 'A330-300 3D',
   },
   {
     id: 'c172-cockpit',
-    title: 'Cockpit EFB Integration — Airfoillabs C172NG',
-    caption: 'Seamless touchscreen integration rendered directly onto the Airfoillabs Cessna 172NG Digital cockpit panel display',
+    title: 'Cockpit Tablet — Airfoillabs C172NG',
+    caption: 'Runs directly on the Airfoillabs Cessna 172NG Digital cockpit tablet',
     image: '/images/alphafloorefb/CockpitC172Airfoillabs.jpg',
     tab: 'C172NG Digital',
   },
   {
     id: 'da42-cockpit',
-    title: 'Cockpit EFB Integration — Aerobask DA42NG',
-    caption: 'Native touchscreen integration rendered directly onto the Aerobask Diamond DA42 NG 3D cockpit tablet',
+    title: 'Cockpit Tablet — Aerobask DA42NG',
+    caption: 'Runs directly on the Aerobask Diamond DA42 NG 3D cockpit tablet',
     image: '/images/alphafloorefb/CockpitDA42Aerobask.jpg',
     tab: 'DA42 NG',
   },
   {
     id: 'simbrief',
     title: 'SimBrief Flight Plan',
-    caption: 'One-click dispatch package import with detailed route summary, fuel calculations, and navlog',
+    caption: 'One-click OFP import with route summary, fuel and weights, NOTAMs, briefing maps, winds aloft, and diversions',
     image: '/images/alphafloorefb/SimbriefOFPSummary.png',
     tab: 'SimBrief',
   },
   {
     id: 'weight-balance',
     title: 'Weight & Balance',
-    caption: 'Interactive passenger cabin boarding, cargo hold distribution, and dynamic CG flight envelope',
+    caption: 'Cabin seating map, cargo holds, fuel loading, and live CG envelope',
     image: '/images/alphafloorefb/WeightBalance.png',
     tab: 'Weight & Balance',
   },
   {
     id: 'takeoff',
     title: 'Takeoff Performance Calculator',
-    caption: 'Assumed FLEX temperature, V1/VR/V2 speeds, and direct FMGS / MCDU scratchpad sync',
+    caption: 'FLEX temperature, V1/VR/V2 speeds, and direct send to the MCDU scratchpad',
     image: '/images/alphafloorefb/TakeOffPerf.png',
     tab: 'Takeoff Perf',
   },
   {
     id: 'charts',
-    title: 'Navigraph Charts & Moving Map Integration',
-    caption: 'Worldwide Jeppesen charts, terminal procedures, and georeferenced real-time GPS position overlay',
+    title: 'Navigraph Charts, Moving Map & Airport Info',
+    caption: 'Jeppesen charts with live aircraft position, moving map, airport details, and tap-to-tune radio frequencies',
     image: '/images/alphafloorefb/ChartsChartOverlay.png',
     tab: 'Charts & Map',
   },
   {
     id: 'checklists',
-    title: 'Interactive Operational Checklists',
-    caption: 'Challenge-and-response operational checklists for airliner and GA flight phases with custom JSON support',
+    title: 'Operational Checklists',
+    caption: 'Interactive normal checklists for airliners, business jets, and GA aircraft, plus custom JSON support',
     image: '/images/alphafloorefb/Checklists.png',
     tab: 'Checklists',
   },
   {
     id: 'ground',
     title: 'Doors & Ground Services',
-    caption: 'Interactive overhead aircraft schematic controlling passenger doors, cargo hatches and GPU',
+    caption: 'Control passenger doors, cargo hatches, GPU, chocks, and covers from an overhead aircraft view',
     image: '/images/alphafloorefb/GroundOps.png',
     tab: 'Ground Ops',
   },
   {
     id: 'documents',
     title: 'Documents & PDF Viewer',
-    caption: 'In-cockpit PDF reader for Quick Reference Handbooks, airline SOPs, and company flight manuals',
+    caption: 'Read QRHs, SOPs, and flight manuals right inside the cockpit',
     image: '/images/alphafloorefb/Documents.png',
     tab: 'Documents',
   },
   {
     id: 'browser',
-    title: 'Embedded Web Browser',
-    caption: 'Browser with tabs and bookmarks support',
+    title: 'Built-In Web Browser',
+    caption: 'Open aviation websites right on the tablet with tabs and bookmarks',
     image: '/images/alphafloorefb/Browser.png',
     tab: 'Browser',
   },
@@ -86,8 +86,8 @@ const carouselSlides = [
 ---
 
 <Layout
-  title="AlphaFloor EFB — Modern Electronic Flight Bag for X-Plane 12"
-  description="Modern Electronic Flight Bag for X-Plane 12. Integrated into 3D cockpit tablets on supported aircraft, resizable 2D floating window, and accessible from any iPad, tablet, or browser over local Wi-Fi. Features deep airframe profiles for Airbus fleet, Cessna 172, and Diamond DA42."
+  title="AlphaFloor EFB — Electronic Flight Bag for X-Plane 12"
+  description="Electronic Flight Bag for X-Plane 12. Works in 3D cockpit tablets, a resizable 2D window, or any iPad, tablet, or browser over local Wi-Fi. Includes SimBrief OFP, Navigraph charts with frequency auto-tuning, ACARS/CPDLC, Notepad, performance calculators, weight & balance, and checklists."
   image="/images/alphafloorefb-icon.png"
 >
   <!-- Hero Section -->
@@ -96,16 +96,16 @@ const carouselSlides = [
       <div class="efb-hero-badge-wrap">
         <span class="section-tag">
           <img src="/images/alphafloorefb-icon.png" alt="AlphaFloor EFB" class="hero-badge-icon" width="22" height="22" />
-          <span>Modern Electronic Flight Bag · X-Plane 12</span>
+          <span>Electronic Flight Bag · X-Plane 12</span>
         </span>
       </div>
 
       <h1 class="efb-hero-title">
-        The Modern Electronic Flight Bag for <span class="gradient-text">X-Plane 12</span>
+        An Electronic Flight Bag for <span class="gradient-text">X-Plane 12</span>
       </h1>
 
       <p class="efb-hero-subtitle">
-        Fly with native 3D cockpit integration on supported airframes, or bring the EFB to any aircraft via the resizable 2D floating window and Wi-Fi streaming to your iPad, tablet, or phone.
+        Use it directly on the 3D tablet in your cockpit, in a resizable 2D popup window, or on an iPad, Android tablet, or second monitor over your home Wi-Fi.
       </p>
 
       <div class="efb-hero-actions">
@@ -140,17 +140,18 @@ const carouselSlides = [
 
       <!-- Quick Aircraft Fleet Compatibility Pills -->
       <div class="fleet-strip">
-        <span class="fleet-label">SUPPORTED FLEET:</span>
+        <span class="fleet-label">SUPPORTED AIRCRAFT:</span>
         <div class="fleet-tags">
-          <span class="fleet-badge">ToLiss A319</span>
-          <span class="fleet-badge">ToLiss A320 / A320neo</span>
-          <span class="fleet-badge">ToLiss A321 / XLR</span>
-          <span class="fleet-badge">ToLiss A330-900</span>
-          <span class="fleet-badge">ToLiss A340-600</span>
-          <span class="fleet-badge">Laminar Research A330-300</span>
-          <span class="fleet-badge">Aerobask Diamond DA42 NG</span>
+          <span class="fleet-badge">ToLiss Airbus Fleet</span>
+          <span class="fleet-badge">Laminar A330-300</span>
+          <span class="fleet-badge">Zibo 737-800X</span>
+          <span class="fleet-badge">Felis 747-200F</span>
+          <span class="fleet-badge">Aerobask Falcon 8X</span>
+          <span class="fleet-badge">Thranda Pilatus PC-12</span>
+          <span class="fleet-badge">Aerobask DA42 NG</span>
           <span class="fleet-badge">Airfoillabs C172 Digital</span>
-          <span class="fleet-badge">Other Aircraft (Generic Mode)</span>
+          <span class="fleet-badge">Any AviTab Aircraft</span>
+          <span class="fleet-badge">Any Aircraft (2D &amp; Web)</span>
         </div>
       </div>
 
@@ -236,10 +237,10 @@ const carouselSlides = [
   <section class="section" id="features">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag cyan">Display Technology</span>
-        <h2 class="section-title">One Plugin. Three Ways to Fly.</h2>
+        <span class="section-tag cyan">Flexible Display</span>
+        <h2 class="section-title">Three Ways to Use It</h2>
         <p class="section-subtitle">
-          Whether you prefer a native 3D cockpit tablet display, a resizable 2D floating popup window, or an interactive touch experience on your iPad at your desk, AlphaFloor EFB delivers all three simultaneously.
+          Use AlphaFloor EFB inside the 3D cockpit, in a floating 2D window, or on a real tablet at your desk—all synced at the same time.
         </p>
       </div>
 
@@ -252,13 +253,13 @@ const carouselSlides = [
             </svg>
           </div>
           <span class="telemetry-badge cyan">IN-COCKPIT 3D DISPLAY</span>
-          <h3 class="feature-title">Native 3D Cockpit Integration</h3>
+          <h3 class="feature-title">3D Cockpit Tablet</h3>
           <p class="feature-desc">
-            Renders directly into 3D cockpit tablet displays on supported aircraft. On the Laminar Research A330-300, AlphaFloor EFB injects a standalone 3D tablet model directly via the modern Avionics API.
+            Runs directly on the cockpit tablet screen of supported aircraft—and any AviTab-compatible plane. On the Laminar A330-300 and Aerobask Falcon 8X, it adds a 3D tablet right in the cockpit.
           </p>
           <ul class="feature-bullet-list">
-            <li><strong>3D Tablet Injection:</strong> Exclusively for Laminar Research A330-300</li>
-            <li><strong>Cockpit EFB Screen Takeover:</strong> ToLiss fleet, Aerobask DA42, and Airfoillabs C172</li>
+            <li><strong>Added 3D Tablet:</strong> Laminar A330-300 and Aerobask Falcon 8X</li>
+            <li><strong>Built-in Tablet Screens:</strong> ToLiss fleet, Zibo 737, Felis 747-200F, Thranda PC-12, Aerobask DA42, Airfoillabs C172, and any AviTab aircraft</li>
           </ul>
         </div>
 
@@ -270,14 +271,14 @@ const carouselSlides = [
             </svg>
           </div>
           <span class="telemetry-badge green">RESIZABLE 2D WINDOW</span>
-          <h3 class="feature-title">Standalone 2D Popup Window</h3>
+          <h3 class="feature-title">2D Floating Window</h3>
           <p class="feature-desc">
-            Fly any aircraft in X-Plane 12 with a native, movable, and resizable 2D floating window accessible anytime from the simulator menu.
+            Open a movable, resizable 2D window in any X-Plane 12 aircraft whenever you want a larger view or are flying a plane without a cockpit tablet.
           </p>
           <ul class="feature-bullet-list">
-            <li>Quick toggle via Plugins menu or custom keyboard shortcut</li>
-            <li>Freely resizable and dockable anywhere across your displays</li>
-            <li>Enables Generic Mode in any aircraft where cockpit tablets aren't available</li>
+            <li>Toggle from the Plugins menu or bind to a keyboard/joystick button</li>
+            <li>Resize and place anywhere across your monitors</li>
+            <li>Works in every X-Plane 12 aircraft</li>
           </ul>
         </div>
 
@@ -289,14 +290,14 @@ const carouselSlides = [
             </svg>
           </div>
           <span class="telemetry-badge amber">EXTERNAL TABLET & BROWSER</span>
-          <h3 class="feature-title">Fly with Any Tablet Over Wi-Fi</h3>
+          <h3 class="feature-title">Use Your iPad or Tablet Over Wi-Fi</h3>
           <p class="feature-desc">
-            Connect your iPad, Android tablet, phone, or second PC screen simply by opening your web browser. No App Store downloads, cables, or third-party client apps to install.
+            Open the local address (or scan the QR code in Settings) from Safari or Chrome on your iPad, Android tablet, phone, or laptop. No companion app or cables needed.
           </p>
           <ul class="feature-bullet-list">
-            <li>Instant real-time synchronization between the cockpit and your tablet</li>
-            <li>Responsive touch controls with pinch-to-zoom on maps and charts</li>
-            <li>100% private and local: runs entirely across your home Wi-Fi network</li>
+            <li>Stays in sync with the cockpit display in real time</li>
+            <li>Touch-friendly controls with pinch-to-zoom on charts and maps</li>
+            <li>Runs strictly on your local network</li>
           </ul>
         </div>
       </div>
@@ -307,72 +308,102 @@ const carouselSlides = [
   <section class="section apps-section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag green">Complete EFB Suite</span>
-        <h2 class="section-title">Everything you Need</h2>
+        <span class="section-tag green">Built-In Apps</span>
+        <h2 class="section-title">What's Inside</h2>
         <p class="section-subtitle">
-          Designed for flight simmers, bringing your essential flight planning, performance tools, and aircraft controls into one unified EFB.
+          Flight planning, charts, radio tuning, ACARS, performance, notes, and aircraft controls in one place.
         </p>
       </div>
 
       <div class="grid-3">
-        <!-- App 1: Takeoff & Landing Perf -->
-        <div class="app-card glass-panel">
-          <div class="app-card-icon">⚡</div>
-          <h3 class="app-card-title">Takeoff & Landing Performance</h3>
-          <p class="app-card-desc">
-            Accurate performance calculation engines. Computes optimal flexible temperature, flap configurations, V1, VR, V2 speeds, required stopping distance, obstacle margins, and single-engine go-around climb gradient.
-          </p>
-          <span class="app-card-tag">FMGS MCDU Scratchpad Sync</span>
-        </div>
-
-        <!-- App 2: Weight & Balance -->
-        <div class="app-card glass-panel">
-          <div class="app-card-icon">⚖️</div>
-          <h3 class="app-card-title">Weight, Balance & CG Envelope</h3>
-          <p class="app-card-desc">
-            Real-time Center of Gravity (% MAC) calculations with an interactive dynamic envelope diagram for airliners and generic payload/fuel station loading for any aircraft.
-          </p>
-          <span class="app-card-tag">Direct Aircraft Payload Injection</span>
-        </div>
-
-        <!-- App 3: SimBrief OFP -->
+        <!-- App 1: SimBrief OFP -->
         <div class="app-card glass-panel">
           <div class="app-card-icon">📋</div>
-          <h3 class="app-card-title">SimBrief OFP Dispatch Viewer</h3>
+          <h3 class="app-card-title">SimBrief OFP</h3>
           <p class="app-card-desc">
-            Fetch your latest SimBrief Operational Flight Plan with a single click. Browse routes, waypoint wind components, alternate airports, contingency fuels, step climbs, and passenger loadsheets in a clean, legible format.
+            Load your latest SimBrief flight plan in one click. Check routes, fuel, weights, NOTAMs, briefing maps, ATC flight plan, and en-route winds. Waypoint ETAs update automatically after takeoff, and you can divert to an alternate or pin matching charts straight from the summary.
           </p>
-          <span class="app-card-tag">One-Click Dispatch Import</span>
+          <span class="app-card-tag">Diversions, NOTAMs &amp; Auto ETA</span>
         </div>
 
-        <!-- App 4: Charts & PDF Viewer -->
+        <!-- App 2: Charts & Airport Info -->
         <div class="app-card glass-panel">
           <div class="app-card-icon">📈</div>
-          <h3 class="app-card-title">Navigraph & PDF Documents</h3>
+          <h3 class="app-card-title">Navigraph Charts &amp; Airport Info</h3>
           <p class="app-card-desc">
-            Seamless Navigraph Charts integration. Built-in PDF reader to display company manuals, SOPs, and airport charts.
+            Browse Navigraph charts with your live aircraft position and an auto-zooming moving map. Open any airport's info panel to check runways and elevation, and tap any frequency to load it straight into COM1 or COM2 standby.
           </p>
-          <span class="app-card-tag">Navigraph & Custom PDF Support</span>
+          <span class="app-card-tag">Tap-to-Tune Frequencies</span>
         </div>
 
-        <!-- App 5: Ground Services & Checklists -->
+        <!-- App 3: ACARS & CPDLC -->
+        <div class="app-card glass-panel">
+          <div class="app-card-icon">📡</div>
+          <h3 class="app-card-title">ACARS &amp; CPDLC</h3>
+          <p class="app-card-desc">
+            Connect to the Hoppie ACARS network directly from the tablet. Request pre-departure clearances (PDC) pre-filled from your OFP, handle CPDLC instructions and requests, send TELEX messages, and pull VATSIM or IVAO D-ATIS.
+          </p>
+          <span class="app-card-tag">Experimental · Hoppie Network</span>
+        </div>
+
+        <!-- App 4: Takeoff & Landing Perf -->
+        <div class="app-card glass-panel">
+          <div class="app-card-icon">⚡</div>
+          <h3 class="app-card-title">Takeoff &amp; Landing Performance</h3>
+          <p class="app-card-desc">
+            Calculate FLEX temperature, flap settings, V1/VR/V2 speeds, landing distances, runway stop margins, and single-engine go-around gradients—with one-click transfer to the MCDU scratchpad on supported Airbus aircraft.
+          </p>
+          <span class="app-card-tag">MCDU Scratchpad Sync</span>
+        </div>
+
+        <!-- App 5: Weight & Balance -->
+        <div class="app-card glass-panel">
+          <div class="app-card-icon">⚖️</div>
+          <h3 class="app-card-title">Weight &amp; Balance</h3>
+          <p class="app-card-desc">
+            Load passengers, cargo, and fuel straight into the aircraft. Includes an interactive cabin seatmap and live CG envelope for supported airliners, plus fuel and payload controls for other aircraft.
+          </p>
+          <span class="app-card-tag">Direct Payload &amp; Fuel Loading</span>
+        </div>
+
+        <!-- App 6: Weather -->
+        <div class="app-card glass-panel">
+          <div class="app-card-icon">🌦️</div>
+          <h3 class="app-card-title">Weather &amp; Vertical Profile</h3>
+          <p class="app-card-desc">
+            View live precipitation radar along your flight plan route alongside a vertical atmospheric cross-section showing clouds, freezing levels, and icing conditions.
+          </p>
+          <span class="app-card-tag">Route Radar &amp; Icing Profile</span>
+        </div>
+
+        <!-- App 7: Notepad -->
+        <div class="app-card glass-panel">
+          <div class="app-card-icon">📝</div>
+          <h3 class="app-card-title">Notepad</h3>
+          <p class="app-card-desc">
+            Jot down clearances, frequencies, and reminders by hand or keyboard across multiple pages. Includes ready-made ATIS and CRAFT templates so you can copy clearances fast.
+          </p>
+          <span class="app-card-tag">ATIS &amp; CRAFT Templates</span>
+        </div>
+
+        <!-- App 8: Ground Services & Checklists -->
         <div class="app-card glass-panel">
           <div class="app-card-icon">🚪</div>
-          <h3 class="app-card-title">Ground Services & Checklists</h3>
+          <h3 class="app-card-title">Ground Services &amp; Checklists</h3>
           <p class="app-card-desc">
-            Manage airliner doors, GPU, air carts, and GA servicing equipment (tie-downs, chocks, engine covers, flags) directly from dynamic airframe schematics. Includes airframe-tailored operational checklists.
+            Control doors, GPU, air carts, chocks, tie-downs, and engine covers from an overhead aircraft view. Includes built-in checklists for supported aircraft plus support for your own custom checklists.
           </p>
-          <span class="app-card-tag">Ground Services & Checklists</span>
+          <span class="app-card-tag">Custom JSON Checklists</span>
         </div>
 
-        <!-- App 6: Embedded Web Browser -->
+        <!-- App 9: Documents & Browser -->
         <div class="app-card glass-panel">
           <div class="app-card-icon">🌐</div>
-          <h3 class="app-card-title">Embedded Web Browser</h3>
+          <h3 class="app-card-title">Documents &amp; Web Browser</h3>
           <p class="app-card-desc">
-            Embedded cockpit web browser with tabs and bookmarks support.
+            Read PDF manuals, QRHs, and SOPs right inside the cockpit, or open aviation websites in the built-in browser with tabs and bookmarks.
           </p>
-          <span class="app-card-tag">Real World Tablet Emulation</span>
+          <span class="app-card-tag">PDF Viewer &amp; Cockpit Browser</span>
         </div>
       </div>
     </div>
@@ -412,11 +443,11 @@ const carouselSlides = [
             </li>
             <li>
               <span class="perk-icon">✓</span>
-              <span>Broad aircraft support + deep airframe profiles (Airbus, C172, DA42)</span>
+              <span>Dedicated profiles (Airbus, 737, 747-200F, Falcon 8X, PC-12, C172, DA42) + AviTab &amp; generic aircraft</span>
             </li>
             <li>
               <span class="perk-icon">✓</span>
-              <span>SimBrief & Navigraph charts integration</span>
+              <span>SimBrief, Navigraph charts, and Hoppie ACARS/CPDLC integration</span>
             </li>
             <li>
               <span class="perk-icon">✓</span>
@@ -514,7 +545,7 @@ const carouselSlides = [
           <div class="terms-item">
             <h4 class="terms-heading">2. Exportable License Key File (<code class="code-token">AlphaFloorEFB.lic</code>)</h4>
             <p>
-              Upon purchase, you immediately receive a license key string and can download your standalone <code class="code-token">AlphaFloorEFB.lic</code> file. Simply place this file into the plugin directory on your other computers for effortless automatic activation.
+              Upon purchase, you immediately receive a license key string and can download your standalone <code class="code-token">AlphaFloorEFB.lic</code> file. Drop it into the plugin folder on your other computers to activate automatically.
             </p>
           </div>
 
@@ -665,7 +696,7 @@ const carouselSlides = [
           <div class="step-num">03</div>
           <h3 class="step-title">(Optional) Connect Your Tablet</h3>
           <p class="step-desc">
-            Open the Settings tab on the EFB to see your local LAN URL (e.g. <code class="code-token">http://192.168.1.42:8080</code>). Type it into Safari on your iPad to fly with external touch controls!
+            Open Settings on the EFB to see your local network address (e.g. <code class="code-token">http://192.168.1.42:40899</code>) or scan the QR code to open the EFB on your iPad or tablet.
           </p>
         </div>
       </div>
@@ -678,8 +709,8 @@ const carouselSlides = [
             </svg>
           </div>
           <div class="docs-banner-text">
-            <h4>Looking for complete operational instructions?</h4>
-            <p>Our online pilot user guide details takeoff & landing performance calculations, SimBrief sync, weight & balance, and checklist customizations.</p>
+            <h4>Want the full user guide?</h4>
+            <p>The online docs cover SimBrief, Navigraph charts and radio tuning, ACARS/CPDLC, Notepad templates, performance calculators, weight &amp; balance, and custom checklists.</p>
           </div>
         </div>
         <a href="/alphafloorefb/docs/" class="btn btn-secondary btn-md">
@@ -696,15 +727,15 @@ const carouselSlides = [
   <section class="section faq-section" id="faq">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Frequently Asked Questions</span>
-        <h2 class="section-title">Got Questions? We've Got Answers.</h2>
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
       </div>
 
       <div class="faq-list">
         <div class="faq-item glass-panel">
           <h3 class="faq-question">How does AlphaFloor EFB appear in the 3D cockpit?</h3>
           <p class="faq-answer">
-            AlphaFloor EFB powers the 3D pilot tablet screens inside the cockpit automatically. You don't need to configure anything in the aircraft—it is ready to fly as soon as you load any supported aircraft.
+            On supported aircraft and any plane with an AviTab cockpit tablet, AlphaFloor EFB shows up on the cockpit tablet automatically when you load the flight—no extra setup needed. You can also turn off cockpit rendering per aircraft from the Plugins menu or Settings if you prefer the aircraft's built-in tablet.
           </p>
         </div>
 
@@ -712,12 +743,13 @@ const carouselSlides = [
           <h3 class="faq-question">Which aircraft are currently supported?</h3>
           <div class="faq-answer">
             <p>
-              AlphaFloor EFB provides tailored cockpit integrations for supported airframes and extends baseline flight bag capabilities to any aircraft in X-Plane 12:
+              AlphaFloor EFB works in any X-Plane 12 aircraft, with extra cockpit and system integration for specific models:
             </p>
             <ul>
-              <li><strong>Injected 3D Virtual Cockpit Tablet:</strong> Exclusively for the <strong>Laminar Research Airbus A330-300</strong> via X-Plane 12's modern Avionics API.</li>
-              <li><strong>Cockpit EFB Integration (Existing Screen Takeover):</strong> Exclusively for the <strong>ToLiss Airbus Fleet</strong> (A319, A320, A320neo, A321, A321neo / XLR, A330-900, A340-600), <strong>Aerobask Diamond DA42 NG</strong>, and <strong>Airfoillabs Cessna 172 Digital</strong>.</li>
-              <li><strong>Other Aircraft (Generic Mode):</strong> Operates in any X-Plane 12 aircraft via the resizable 2D floating popup window and Wi-Fi web tablet, providing SimBrief OFP flight plans, worldwide Navigraph charts, live weather radar, PDF documents viewer, checklist viewer, and standard fuel/payload loading.</li>
+              <li><strong>Added 3D Cockpit Tablet:</strong> <strong>Laminar Research Airbus A330-300</strong> and <strong>Aerobask Dassault Falcon 8X</strong>.</li>
+              <li><strong>Dedicated Cockpit Tablet Support:</strong> <strong>ToLiss Airbus Fleet</strong> (A319, A320, A320neo, A321, A321neo / XLR, A330-900, A340-600), <strong>Zibo 737-800X</strong> (and LevelUp 737NG), <strong>Felis 747-200F</strong>, <strong>Thranda Pilatus PC-12</strong>, <strong>Aerobask Diamond DA42 NG</strong>, and <strong>Airfoillabs Cessna 172 Digital</strong>.</li>
+              <li><strong>Any AviTab-Compatible Aircraft:</strong> Automatically displays inside the aircraft's 3D cockpit tablet slot.</li>
+              <li><strong>All Other Aircraft:</strong> Runs via the resizable 2D popup window and Wi-Fi web tablet with SimBrief OFP, Navigraph charts and frequency tuning, ACARS/CPDLC, Notepad, weather radar, PDF documents, checklists, and basic fuel/payload loading.</li>
             </ul>
           </div>
         </div>
