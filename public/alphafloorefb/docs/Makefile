@@ -6,11 +6,11 @@ pdf:
 	./build-pdf.sh ../user-guide.pdf
 
 html:
-	cd .. && mkdocs build
+	cd .. && zensical build --clean
 
 serve:
-	cd .. && mkdocs serve
+	cd .. && zensical serve
 
 clean:
 	rm -f ../user-guide.pdf
-	rm -rf ../site
+	rm -rf ../site ../.cache
