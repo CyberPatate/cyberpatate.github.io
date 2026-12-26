@@ -1,0 +1,89 @@
+I
+800
+OBJ
+
+GLOBAL_cockpit_lit
+TEXTURE	AlphaFloor_Tablet.png
+POINT_COUNTS	16	0	0	24
+
+# Captain EFB1 full screen quad (0..3) (+2.5mm along surface normal)
+VT	0.155884	0.110681	-0.368642	0.57098	0.72023	0.39403	0.00000	1.00000
+VT	0.235976	0.131871	-0.523434	0.57098	0.72023	0.39403	1.00000	1.00000
+VT	0.322756	0.045014	-0.490422	0.57098	0.72023	0.39403	1.00000	0.00000
+VT	0.242664	0.023824	-0.335630	0.57098	0.72023	0.39403	0.00000	0.00000
+
+# First Officer EFB2 full screen quad (4..7) (+2.5mm along surface normal)
+VT	-0.227680	0.131318	-0.523366	-0.57043	0.72078	0.39382	0.00000	1.00000
+VT	-0.147584	0.110128	-0.368567	-0.57043	0.72078	0.39382	1.00000	1.00000
+VT	-0.234424	0.023344	-0.335519	-0.57043	0.72078	0.39382	1.00000	0.00000
+VT	-0.314516	0.044534	-0.490311	-0.57043	0.72078	0.39382	0.00000	0.00000
+
+# Captain EFB1 invisible AVITAB-tab restore clickspot (8..11)
+VT	0.158361	0.109192	-0.369509	0.57098	0.72023	0.39403	0.00000	1.00000
+VT	0.171658	0.112709	-0.395207	0.57098	0.72023	0.39403	1.00000	1.00000
+VT	0.178663	0.105697	-0.392542	0.57098	0.72023	0.39403	1.00000	0.00000
+VT	0.165367	0.102180	-0.366844	0.57098	0.72023	0.39403	0.00000	0.00000
+
+# First Officer EFB2 invisible AVITAB-tab restore clickspot (12..15)
+VT	-0.228594	0.129416	-0.521209	-0.57043	0.72078	0.39382	0.00000	1.00000
+VT	-0.215297	0.125898	-0.495510	-0.57043	0.72078	0.39382	1.00000	1.00000
+VT	-0.222307	0.118892	-0.492841	-0.57043	0.72078	0.39382	1.00000	0.00000
+VT	-0.235604	0.122410	-0.518540	-0.57043	0.72078	0.39382	0.00000	0.00000
+
+IDX10	0	1	2	3	0	2	4	5	6	7
+IDX10	4	6	8	9	10	11	8	10	12	13
+IDX	14
+IDX	15
+IDX	12
+IDX	14
+
+# Full-screen AlphaFloorEFB avionics overlay (active when tablet_3d_hidden == 0)
+ANIM_begin
+	ANIM_hide	0.5	1.5	AlphaFloorEFB/tablet_3d_hidden
+	ATTR_shiny_rat	0.0
+	ATTR_manip_device	hand	AlphaFloorEFB_ToLiss	EFB
+	ATTR_cockpit_device	AlphaFloorEFB_ToLiss	63	0	1
+
+	ANIM_begin
+		ANIM_trans_begin	AlphaFloorEFB/window_pos_l
+		ANIM_trans_key	0	-1.25008	0.63307997	-28.134636
+		ANIM_trans_key	0.5	-1.18173	0.59440997	-28.117886
+		ANIM_trans_key	1	-1.35186	0.59491994	-27.677638
+		ANIM_trans_end
+		TRIS	0 6
+	ANIM_end
+
+	ANIM_begin
+		ANIM_trans_begin	AlphaFloorEFB/window_pos_r
+		ANIM_trans_key	0	1.25008	0.63308001	-28.13464
+		ANIM_trans_key	0.5	1.18173	0.59441	-28.117889
+		ANIM_trans_key	1	1.35186	0.59491998	-27.677641
+		ANIM_trans_end
+		TRIS	6 6
+	ANIM_end
+ANIM_end
+
+# Invisible AVITAB-tab restore clickspot (active when minimized: tablet_3d_hidden == 1)
+ANIM_begin
+	ANIM_hide	-0.5	0.5	AlphaFloorEFB/tablet_3d_hidden
+	ATTR_draw_disable
+	ATTR_manip_command	button	AlphaFloorEFB/toggle_overlay	Show AlphaFloor EFB
+
+	ANIM_begin
+		ANIM_trans_begin	AlphaFloorEFB/window_pos_l
+		ANIM_trans_key	0	-1.25008	0.63307997	-28.134636
+		ANIM_trans_key	0.5	-1.18173	0.59440997	-28.117886
+		ANIM_trans_key	1	-1.35186	0.59491994	-27.677638
+		ANIM_trans_end
+		TRIS	12 6
+	ANIM_end
+
+	ANIM_begin
+		ANIM_trans_begin	AlphaFloorEFB/window_pos_r
+		ANIM_trans_key	0	1.25008	0.63308001	-28.13464
+		ANIM_trans_key	0.5	1.18173	0.59441	-28.117889
+		ANIM_trans_key	1	1.35186	0.59491998	-27.677641
+		ANIM_trans_end
+		TRIS	18 6
+	ANIM_end
+ANIM_end
